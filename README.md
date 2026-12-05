@@ -147,9 +147,9 @@ python scripts/make_paper_manifold.py --ckpt results/ld_efdmix_gc_proto1_seed0/c
 ## Citation
 
 ```bibtex
-@article{almouradi2026domain,
+@article{khoshbakht2026domain,
   title   = {Domain Generalized Multi-Label Remote Sensing Scene Classification},
-  author  = {Almouradi, Alaa and Aptoula, Erchan},
+  author  = {Khoshbakht, Amirreza and Almouradi, Alaa and Aptoula, Erchan},
   journal = {IEEE Transactions on Geoscience and Remote Sensing},
   year    = {2026}
 }
