@@ -1,0 +1,5 @@
+# Insertion-stage study: GLOBAL EFDMix baseline moved from its fixed stages {1,2} to stage {2} only. alpha / p come from
+# configs/tuned/proto1/efdmix.yaml (its own tuned values), nothing is retuned.
+resnet_insert_layers: '2'
+num_workers: 4
+delete_checkpoint_after_test: true

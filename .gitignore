@@ -1,0 +1,38 @@
+# --- Datasets: images are not redistributed (see README); the annotation CSVs and label map are tracked ---
+/data/*
+!/data/annotations/
+!/data/label_maps/
+
+# --- Training runs, checkpoints, logs and derived outputs ---
+/results/
+/results_*/
+/logs_*/
+/outputs/
+*.log
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+
+# --- Generated paper figures and tables (paper/scripts/ writes them here) ---
+/paper/figures/
+/paper/tables/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# --- Environments ---
+.venv/
+venv/
+env/
+
+# --- Editor / OS ---
+.vscode/
+.idea/
+.DS_Store
+*.bak
+*.swp

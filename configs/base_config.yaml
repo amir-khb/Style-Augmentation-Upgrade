@@ -1,0 +1,32 @@
+# ─── base_config.yaml ─────────────────────────────────────────────────────
+# Base configuration shared by all methods (lowest priority). Method defaults, the tuned configs in configs/tuned/
+# and --extra_config files are merged on top (see src/utils/config_utils.py).
+
+# ── Data paths (relative to the repository root) ──────────────────────────
+ucm_image_dir:  "data/ucm"         # flat folder of UCM images (<name>.tif)
+ucm_csv:        "data/annotations/ucm_multilabels.csv"
+aid_image_dir:  "data/aid"         # flat folder of AID images (<name>.jpg)
+aid_csv:        "data/annotations/aid_multilabels.csv"
+dfc15_image_dir: "data/dfc15"      # flat folder of DFC15 images (<name>.png)
+dfc15_csv:      "data/annotations/dfc_multilabels.csv"
+
+# ── Model ─────────────────────────────────────────────────────────────────
+pretrained:     true            # ImageNet-pretrained ResNet-50
+img_size:       224
+num_labels:     6
+
+# ── Training ──────────────────────────────────────────────────────────────
+num_epochs:         100
+batch_size:         32          # must be divisible by 2 (n_source_domains)
+backbone_lr:        0.0001      # overridden by configs/tuned/proto*/base.yaml
+head_lr:            0.001
+weight_decay:       0.001
+grad_clip:          1.0
+early_stop_patience: 15
+
+# ── Loss ──────────────────────────────────────────────────────────────────
+loss:           "bce"
+
+# ── Misc ──────────────────────────────────────────────────────────────────
+n_domains:      2               # number of source domains per protocol
+debug:          false

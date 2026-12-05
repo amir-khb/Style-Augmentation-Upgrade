@@ -1,0 +1,6 @@
+bank_size: 256
+div_loss_weight: 0.01621594878686521
+llam_temperature: 0.011045407954753499
+mix_prob: 0.6350969298196486
+resnet_insert_layers: 1,3
+warmup_epochs: 1

@@ -1,0 +1,3 @@
+gc_flip_aligned: true
+attn_perturb: noise
+attn_perturb_level: 0.10

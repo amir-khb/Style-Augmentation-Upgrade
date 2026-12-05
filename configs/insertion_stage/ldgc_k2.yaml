@@ -1,0 +1,7 @@
+# Insertion-stage study (Splits 2/3): LD-EFDMix-GC, single insertion stage 2. Merged AFTER configs/tuned/proto{2,3}/*.yaml;
+# ONLY resnet_insert_layers differs from the Table V / VI runs.
+resnet_insert_layers: '2'
+gc_flip_aligned: true
+num_workers: 4
+save_optimizer_state: false
+delete_checkpoint_after_test: true

@@ -1,0 +1,5 @@
+# Insertion-stage study (Splits 2/3): GLOBAL EFDMix moved from its fixed stages {1,2} to stage {1} only (= the stage the LD-EFDMix-GC
+# model uses on Splits 2/3). alpha / p from configs/tuned/proto{2,3}/efdmix.yaml (its own tuned values), nothing retuned.
+resnet_insert_layers: '1'
+num_workers: 4
+delete_checkpoint_after_test: true

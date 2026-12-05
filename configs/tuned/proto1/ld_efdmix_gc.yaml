@@ -1,0 +1,6 @@
+alpha: 0.4497831277287402
+gc_refresh_interval: 9
+mix_prob: 0.2039420232407792
+resnet_insert_layers: '2'
+topk_ratio: 0.3444847625005461
+warmup_epochs: 9

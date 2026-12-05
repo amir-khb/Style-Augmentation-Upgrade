@@ -1,0 +1,7 @@
+alpha: 5.0
+mix_prob: 0.8
+resnet_insert_layers: '1'
+warmup_epochs: 5 
+div_loss_weight: 0.1
+llam_temperature: 10.0
+bank_size: 128

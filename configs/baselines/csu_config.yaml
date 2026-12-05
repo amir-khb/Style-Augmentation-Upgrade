@@ -1,0 +1,5 @@
+# CSU (Zhang et al., WACV 2024) — Domain Generalization with Correlated Style Uncertainty
+# Models the full covariance of per-channel feature statistics (inter-channel correlations).
+# Extension of DSU that samples from multivariate Gaussian instead of independent per-channel.
+csu_beta:  0.3    # covariance perturbation magnitude
+mix_prob:  0.5

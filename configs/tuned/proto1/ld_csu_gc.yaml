@@ -1,0 +1,5 @@
+csu_beta: 0.13251746550535565
+gc_refresh_interval: 15
+mix_prob: 0.5283606986719693
+resnet_insert_layers: '1'
+warmup_epochs: 8

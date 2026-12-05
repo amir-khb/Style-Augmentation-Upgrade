@@ -1,0 +1,6 @@
+alpha: 5.0
+gc_refresh_interval: 13
+mix_prob: 0.8
+resnet_insert_layers: '1'
+warmup_epochs: 5
+topk_ratio: 0.6

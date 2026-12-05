@@ -1,0 +1,6 @@
+# A6: LD-MixStyle without style memory bank (batch-pairing only)
+alpha:          0.4
+warmup_epochs:  15
+mix_prob:       0.5
+llam_temperature: 2.0
+div_loss_weight: 0.1

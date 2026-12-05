@@ -1,0 +1,3 @@
+# EFDMix (Zhang et al., CVPR 2022) — Exact Feature Distribution Mixing
+alpha:    0.4
+mix_prob: 0.5

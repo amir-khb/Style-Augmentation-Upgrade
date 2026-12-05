@@ -1,0 +1,2 @@
+gc_flip_aligned: true
+attn_perturb: xsample

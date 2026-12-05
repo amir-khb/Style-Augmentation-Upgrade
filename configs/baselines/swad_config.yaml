@@ -1,0 +1,5 @@
+# SWAD (Cha et al., NeurIPS 2021) — Stochastic Weight Averaging Dense
+# The model is standard BCE; SWAD weight averaging is applied in train.py.
+swad_start:    0.7   # fraction of training when averaging window opens
+swad_end:      0.9   # fraction of training when averaging window closes
+swad_freq:     1     # average every N epochs within the window

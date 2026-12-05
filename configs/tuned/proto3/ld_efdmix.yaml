@@ -1,0 +1,7 @@
+alpha: 0.22908890386471092
+div_loss_weight: 0.01614915105685194
+llam_temperature: 0.15546306621573128
+mix_prob: 0.20452839158977593
+resnet_insert_layers: 1,2
+topk_ratio: 0.7223169824259326
+warmup_epochs: 1

@@ -1,0 +1,7 @@
+# Shared run controls for the attention-quality study (LD-EFDMix-GC, Split 1). Merged AFTER configs/tuned/proto1/*.yaml,
+# so the tuned hyper-parameters (alpha, p, K, W=9, rho, R=9, lrs) are exactly those of the published Split-1 runs.
+select_after_warmup: true     # report the best-source-val epoch among epochs where attention is active (>= W), for EVERY arm
+seed_pairing: true            # seed the in-batch partner choice so arms of one seed differ only in the bank
+gc_log_agreement: true
+num_workers: 6
+save_optimizer_state: false

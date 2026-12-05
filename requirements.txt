@@ -1,0 +1,14 @@
+# Python 3.10. Versions of the environment used for the experiments.
+# Install PyTorch for your CUDA version first if the default wheel does not match (https://pytorch.org).
+torch==2.10.0
+torchvision==0.25.0
+numpy==2.2.6
+scipy==1.15.3
+pandas==2.3.3
+scikit-learn==1.7.2
+Pillow==12.1.1
+PyYAML==6.0.3
+optuna==4.7.0
+matplotlib==3.10.8
+# optional: nicer console tables in scripts/analyse_results.py
+# tabulate

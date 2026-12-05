@@ -1,0 +1,7 @@
+# Insertion-stage study: LD-EFDMix-GC, Split 1. Merged AFTER configs/tuned/proto1/*.yaml, so alpha, p, rho, R, W and the
+# optimiser settings are the Table III / Table IV ones. ONLY resnet_insert_layers differs between arms.
+resnet_insert_layers: '2'
+gc_flip_aligned: true          # explicit (== current default for ResNet *_gc models); recorded in config.yaml
+num_workers: 4                 # data loading only
+save_optimizer_state: false    # file size only
+delete_checkpoint_after_test: true

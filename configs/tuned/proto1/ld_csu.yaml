@@ -1,0 +1,6 @@
+csu_beta: 0.5529073188281501
+div_loss_weight: 0.08356499023325524
+llam_temperature: 0.01673601016782578
+mix_prob: 0.2845545349848576
+resnet_insert_layers: '1'
+warmup_epochs: 3

@@ -1,0 +1,16 @@
+# ld_mixstyle_config.yaml — LD-MixStyle defaults (override base_config.yaml for method=ld_mixstyle and a6_no_bank).
+# The tuned values in configs/tuned/proto*/ld_mixstyle.yaml are loaded on top.
+
+# ── Mixing distribution ───────────────────────────────────────────────────
+alpha:           0.4      # Beta(α,α) concentration
+mix_prob:        0.5      # stochastic gate: apply mixing with probability p
+
+# ── LLAM ──────────────────────────────────────────────────────────────────
+llam_temperature: 2.0     # spatial-softmax temperature (τ ≤ 1 → sigmoid attention, see src/models/llam.py)
+bank_size: 128            # per-label style-bank size M
+
+# ── Warm-up ───────────────────────────────────────────────────────────────
+warmup_epochs:   15       # global mixing for the first W epochs, then a linear ramp to per-label mixing
+
+# ── Auxiliary losses ──────────────────────────────────────────────────────
+div_loss_weight: 0.1      # weight of the LLAM attention-diversity loss

@@ -1,0 +1,28 @@
+{
+  "labels": ["building", "car", "tree", "water", "pavement", "ship"],
+  "ucm_map": {
+    "buildings": "building",
+    "cars": "car",
+    "trees": "tree",
+    "water": "water",
+    "pavement": "pavement",
+    "ship": "ship"
+  },
+  "aid_map": {
+    "buildings": "building",
+    "cars": "car",
+    "trees": "tree",
+    "water": "water",
+    "pavement": "pavement",
+    "ship": "ship"
+  },
+  "dfc_map": {
+    "building": "building",
+    "car": "car",
+    "tree": "tree",
+    "water": "water",
+    "impervious": "pavement",
+    "boat": "ship"
+  },
+  "num_labels": 6
+}
